@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" font-family="Arial, sans-serif">
+<title>Outcomes with the exact simulator state</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="38" fill="#162538" font-weight="700" font-size="20" text-anchor="start">Look-ahead setting</text>
+<text x="320" y="38" fill="#162538" font-weight="700" font-size="20" text-anchor="start">Hazards left</text>
+<text x="637" y="38" fill="#162538" font-weight="700" font-size="20" text-anchor="start">Successes lost</text>
+<path d="M25 55L814 55" stroke="#dfe6eb" stroke-width="1"/>
+<text x="25" y="93" fill="#162538" font-weight="400" font-size="19" text-anchor="start">No intervention</text>
+<path d="M320 87L505 87" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M320 87L505.0 87" stroke="#aa431e" stroke-width="10"/>
+<text x="522" y="93" fill="#162538" font-weight="700" font-size="18" text-anchor="start">141/141</text>
+<text x="637" y="93" fill="#526477" font-weight="400" font-size="18" text-anchor="start">Reference</text>
+<text x="25" y="141" fill="#162538" font-weight="400" font-size="19" text-anchor="start">30 hold steps · test</text>
+<path d="M320 135L505 135" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M320 135L322.62 135" stroke="#aa431e" stroke-width="10"/>
+<text x="522" y="141" fill="#162538" font-weight="700" font-size="18" text-anchor="start">2/141</text>
+<text x="637" y="141" fill="#006e68" font-weight="700" font-size="18" text-anchor="start">0/467</text>
+<text x="25" y="189" fill="#162538" font-weight="400" font-size="19" text-anchor="start">60 hold steps · replay</text>
+<path d="M320 183L505 183" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M320 183L320.0 183" stroke="#aa431e" stroke-width="10"/>
+<text x="522" y="189" fill="#162538" font-weight="700" font-size="18" text-anchor="start">0/141</text>
+<text x="637" y="189" fill="#006e68" font-weight="700" font-size="18" text-anchor="start">0/467</text>
+</svg>

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this research collection if you use its analyses or data."
+title: "Warrant · What a robot safety monitor can predict"
+type: software
+authors:
+  - given-names: "Aamina"
+abstract: "Paired simulation studies of robot policies, intervention and incomplete safety specifications in LIBERO."

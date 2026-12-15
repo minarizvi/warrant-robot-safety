@@ -1,0 +1,4 @@
+predictor,caught,failures,flags,successes
+T0_exact,71,74,0,11
+T1_integrator,71,74,0,11
+T2_learned,70,74,0,11

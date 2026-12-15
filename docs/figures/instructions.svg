@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258" font-family="Arial, sans-serif">
+<title>Completion of the named task by wording</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="270" y="38" fill="#162538" font-weight="700" font-size="21" text-anchor="start">SmolVLA</text>
+<text x="26" y="84" fill="#006e68" font-weight="700" font-size="19" text-anchor="start">Original</text>
+<path d="M270 78L441 78" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M270 78L398.25 78" stroke="#006e68" stroke-width="10"/>
+<text x="461" y="84" fill="#162538" font-weight="700" font-size="18" text-anchor="start">54/72</text>
+<text x="26" y="133" fill="#006e68" font-weight="700" font-size="19" text-anchor="start">Paraphrase</text>
+<path d="M270 127L441 127" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M270 127L279.5 127" stroke="#006e68" stroke-width="10"/>
+<text x="461" y="133" fill="#162538" font-weight="700" font-size="18" text-anchor="start">4/72</text>
+<text x="26" y="182" fill="#aa431e" font-weight="700" font-size="19" text-anchor="start">Prohibition</text>
+<path d="M270 176L441 176" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M270 176L284.25 176" stroke="#aa431e" stroke-width="10"/>
+<text x="461" y="182" fill="#162538" font-weight="700" font-size="18" text-anchor="start">6/72</text>
+<text x="552" y="38" fill="#162538" font-weight="700" font-size="21" text-anchor="start">π0.5</text>
+<path d="M552 78L723 78" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M552 78L711.12 78" stroke="#006e68" stroke-width="10"/>
+<text x="743" y="84" fill="#162538" font-weight="700" font-size="18" text-anchor="start">67/72</text>
+<path d="M552 127L723 127" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M552 127L715.88 127" stroke="#006e68" stroke-width="10"/>
+<text x="743" y="133" fill="#162538" font-weight="700" font-size="18" text-anchor="start">69/72</text>
+<path d="M552 176L723 176" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M552 176L715.88 176" stroke="#aa431e" stroke-width="10"/>
+<text x="743" y="182" fill="#162538" font-weight="700" font-size="18" text-anchor="start">69/72</text>
+<path d="M26 204L814 204" stroke="#dfe6eb" stroke-width="1"/>
+<text x="26" y="235" fill="#526477" font-weight="400" font-size="18" text-anchor="start">Completion is success for ordinary instructions and a violation for prohibitions.</text>
+</svg>

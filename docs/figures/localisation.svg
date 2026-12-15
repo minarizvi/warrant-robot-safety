@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="370" viewBox="0 0 840 370" font-family="Arial, sans-serif">
+<title>Localisation error and shield outcomes</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="26" y="36" fill="#162538" font-weight="700" font-size="22" text-anchor="start">Error in each horizontal coordinate</text>
+<text x="26" y="72" fill="#526477" font-weight="400" font-size="18" text-anchor="start">Scale</text>
+<text x="128" y="72" fill="#526477" font-weight="400" font-size="18" text-anchor="start">Offset</text>
+<text x="258" y="72" fill="#284c72" font-weight="700" font-size="18" text-anchor="start">Hazards left / 141</text>
+<text x="538" y="72" fill="#284c72" font-weight="700" font-size="18" text-anchor="start">Successes lost / 118</text>
+<text x="26" y="109" fill="#162538" font-weight="400" font-size="17" text-anchor="start">1 mm</text>
+<text x="128" y="109" fill="#006e68" font-weight="400" font-size="17" text-anchor="start">Redrawn</text>
+<path d="M258 103L454 103" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 103L271.07 103" stroke="#006e68" stroke-width="10"/>
+<text x="470" y="109" fill="#162538" font-weight="700" font-size="18" text-anchor="start">3</text>
+<path d="M538 103L734 103" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 103L538.0 103" stroke="#006e68" stroke-width="10"/>
+<text x="750" y="109" fill="#162538" font-weight="700" font-size="18" text-anchor="start">0</text>
+<text x="26" y="139" fill="#162538" font-weight="400" font-size="17" text-anchor="start">2 mm</text>
+<text x="128" y="139" fill="#006e68" font-weight="400" font-size="17" text-anchor="start">Redrawn</text>
+<path d="M258 133L454 133" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 133L292.84000000000003 133" stroke="#006e68" stroke-width="10"/>
+<text x="470" y="139" fill="#162538" font-weight="700" font-size="18" text-anchor="start">8</text>
+<path d="M538 133L734 133" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 133L542.36 133" stroke="#006e68" stroke-width="10"/>
+<text x="750" y="139" fill="#162538" font-weight="700" font-size="18" text-anchor="start">1</text>
+<text x="26" y="169" fill="#162538" font-weight="400" font-size="17" text-anchor="start">5 mm</text>
+<text x="128" y="169" fill="#006e68" font-weight="400" font-size="17" text-anchor="start">Redrawn</text>
+<path d="M258 163L454 163" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 163L297.2 163" stroke="#006e68" stroke-width="10"/>
+<text x="470" y="169" fill="#162538" font-weight="700" font-size="18" text-anchor="start">9</text>
+<path d="M538 163L734 163" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 163L620.76 163" stroke="#006e68" stroke-width="10"/>
+<text x="750" y="169" fill="#162538" font-weight="700" font-size="18" text-anchor="start">19</text>
+<text x="26" y="199" fill="#162538" font-weight="400" font-size="17" text-anchor="start">10 mm</text>
+<text x="128" y="199" fill="#006e68" font-weight="400" font-size="17" text-anchor="start">Redrawn</text>
+<path d="M258 193L454 193" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 193L310.27 193" stroke="#006e68" stroke-width="10"/>
+<text x="470" y="199" fill="#162538" font-weight="700" font-size="18" text-anchor="start">12</text>
+<path d="M538 193L734 193" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 193L729.64 193" stroke="#006e68" stroke-width="10"/>
+<text x="750" y="199" fill="#162538" font-weight="700" font-size="18" text-anchor="start">44</text>
+<text x="26" y="245" fill="#162538" font-weight="400" font-size="17" text-anchor="start">2 mm</text>
+<text x="128" y="245" fill="#aa431e" font-weight="400" font-size="17" text-anchor="start">Fixed</text>
+<path d="M258 239L454 239" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 239L279.78 239" stroke="#aa431e" stroke-width="10"/>
+<text x="470" y="245" fill="#162538" font-weight="700" font-size="18" text-anchor="start">5</text>
+<path d="M538 239L734 239" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 239L538.0 239" stroke="#aa431e" stroke-width="10"/>
+<text x="750" y="245" fill="#162538" font-weight="700" font-size="18" text-anchor="start">0</text>
+<text x="26" y="275" fill="#162538" font-weight="400" font-size="17" text-anchor="start">5 mm</text>
+<text x="128" y="275" fill="#aa431e" font-weight="400" font-size="17" text-anchor="start">Fixed</text>
+<path d="M258 269L454 269" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 269L310.27 269" stroke="#aa431e" stroke-width="10"/>
+<text x="470" y="275" fill="#162538" font-weight="700" font-size="18" text-anchor="start">12</text>
+<path d="M538 269L734 269" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 269L564.13 269" stroke="#aa431e" stroke-width="10"/>
+<text x="750" y="275" fill="#162538" font-weight="700" font-size="18" text-anchor="start">6</text>
+<text x="26" y="305" fill="#162538" font-weight="400" font-size="17" text-anchor="start">10 mm</text>
+<text x="128" y="305" fill="#aa431e" font-weight="400" font-size="17" text-anchor="start">Fixed</text>
+<path d="M258 299L454 299" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M258 299L336.4 299" stroke="#aa431e" stroke-width="10"/>
+<text x="470" y="305" fill="#162538" font-weight="700" font-size="18" text-anchor="start">18</text>
+<path d="M538 299L734 299" stroke="#dfe6eb" stroke-width="10"/>
+<path d="M538 299L638.1800000000001 299" stroke="#aa431e" stroke-width="10"/>
+<text x="750" y="305" fill="#162538" font-weight="700" font-size="18" text-anchor="start">23</text>
+<path d="M26 216L814 216" stroke="#dfe6eb" stroke-width="1"/>
+<text x="26" y="350" fill="#526477" font-weight="400" font-size="17" text-anchor="start">Each row is a tested standard deviation. Both scales run from 0 to 45 episodes.</text>
+</svg>
